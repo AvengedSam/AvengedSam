@@ -21,8 +21,8 @@ Working towards a **BI / Data Platform Architect** role.
 |---|---|
 | [**powerbi-sales-semantic-model**](https://github.com/AvengedSam/powerbi-sales-semantic-model) | A production-style PBIP project (TMDL + PBIR): a star schema with a type 2 customer dimension, incremental refresh with detect data changes, row-level security on a parent-child hierarchy, a time-intelligence calculation group, design decision records, and Best Practice Analyzer in CI. |
 | [**powerbi-service-operations**](https://github.com/AvengedSam/powerbi-service-operations) | An IT service-desk operations report:<ul><li>business-hours SLA clocks with pauses</li><li>SLA reported by resolved date</li><li>a daily backlog snapshot with semi-additive ageing measures</li><li>median and P90 durations</li><li>drillthrough from any breach to its tickets</li><li>a report-page tooltip</li><li>a colour-as-data design system</li></ul> |
-| [Hotel-Booking-Analytics](https://github.com/AvengedSam/Hotel-Booking-Analytics) | Exploratory analysis of hotel bookings in Python and pandas (2023). |
-| [Uber_Data_Analytics](https://github.com/AvengedSam/Uber_Data_Analytics) | Exploratory analysis of taxi trip data in Python and pandas (2023). |
+| [Hotel-Booking-Analytics](https://github.com/AvengedSam/Hotel-Booking-Analytics) | Why 37% of 119,000 hotel bookings cancel, in Python and pandas: lead time, deposit type, channel and guest signals, with recommendations (2023, refined 2026). |
+| [Uber_Data_Analytics](https://github.com/AvengedSam/Uber_Data_Analytics) | NYC taxi trips modelled as a star schema in Python, queried in SQL and reported in Power BI, with a role-playing location dimension and CI checks (2023, rebuilt 2026). |
 
 ## Toolbox
 
