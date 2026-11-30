@@ -2,6 +2,8 @@
 
 **Analytics Engineer · Power BI & Microsoft Fabric · semantic modelling, DAX, SQL · CI/CD · agentic AI workflows**
 
+[LinkedIn](https://www.linkedin.com/in/saurabhbhondwe/)
+
 I design Power BI semantic models and the delivery around them:
 
 - star schemas
