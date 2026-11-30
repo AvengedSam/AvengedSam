@@ -1,0 +1,30 @@
+# Saurabh Bhondwe
+
+**Analytics Engineer · Power BI & Microsoft Fabric · semantic modelling, DAX, SQL · CI/CD · agentic AI workflows**
+
+I design Power BI semantic models and the delivery around them:
+
+- star schemas
+- incremental refresh
+- row-level security
+- pipelines that deploy every report and model through staged rollouts, with no manual publishing
+
+I also build agent skills that encode modelling, DAX and design standards, with human approval gates before anything reaches production.
+
+Working towards a **BI / Data Platform Architect** role.
+
+## Featured
+
+| Project | What it shows |
+|---|---|
+| [**powerbi-sales-semantic-model**](https://github.com/AvengedSam/powerbi-sales-semantic-model) | A production-style PBIP project (TMDL + PBIR): a star schema with a type 2 customer dimension, incremental refresh with detect data changes, row-level security on a parent-child hierarchy, a time-intelligence calculation group, design decision records, and Best Practice Analyzer in CI. |
+| [Hotel-Booking-Analytics](https://github.com/AvengedSam/Hotel-Booking-Analytics) | Exploratory analysis of hotel bookings in Python and pandas (2023). |
+| [Uber_Data_Analytics](https://github.com/AvengedSam/Uber_Data_Analytics) | Exploratory analysis of taxi trip data in Python and pandas (2023). |
+
+## Toolbox
+
+Power BI · DAX · Power Query (M) · TMDL and PBIR · Microsoft Fabric · Tabular Editor · Best Practice Analyzer · SQL · Azure DevOps pipelines · PowerShell · Python · Git
+
+## Background
+
+I moved into analytics from QA: system, integration and API testing, and SQL data validation. That is where the habit of testing every model and number before release comes from. BE in Electrical Engineering.
