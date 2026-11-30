@@ -20,6 +20,7 @@ Working towards a **BI / Data Platform Architect** role.
 | Project | What it shows |
 |---|---|
 | [**powerbi-sales-semantic-model**](https://github.com/AvengedSam/powerbi-sales-semantic-model) | A production-style PBIP project (TMDL + PBIR): a star schema with a type 2 customer dimension, incremental refresh with detect data changes, row-level security on a parent-child hierarchy, a time-intelligence calculation group, design decision records, and Best Practice Analyzer in CI. |
+| [**powerbi-service-operations**](https://github.com/AvengedSam/powerbi-service-operations) | An IT service-desk operations report:<ul><li>business-hours SLA clocks with pauses</li><li>SLA reported by resolved date</li><li>a daily backlog snapshot with semi-additive ageing measures</li><li>median and P90 durations</li><li>drillthrough from any breach to its tickets</li><li>a report-page tooltip</li><li>a colour-as-data design system</li></ul> |
 | [Hotel-Booking-Analytics](https://github.com/AvengedSam/Hotel-Booking-Analytics) | Exploratory analysis of hotel bookings in Python and pandas (2023). |
 | [Uber_Data_Analytics](https://github.com/AvengedSam/Uber_Data_Analytics) | Exploratory analysis of taxi trip data in Python and pandas (2023). |
 
